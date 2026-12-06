@@ -1,5 +1,7 @@
 # Ilham.dev — Personal Portfolio
 
+![Ilham.dev Portfolio](./portfolio-home.webp)
+
 Personal portfolio website milik **Ilham Arifin**, seorang aspiring Fullstack Developer yang sedang mengembangkan kemampuan di bidang web development.
 
 Website ini dibuat untuk memperkenalkan diri, menampilkan keahlian, mendokumentasikan proyek, dan menyediakan sarana komunikasi.
