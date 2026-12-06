@@ -1,16 +1,117 @@
-# React + Vite
+# Ilham.dev — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website milik **Ilham Arifin**, seorang aspiring Fullstack Developer yang sedang mengembangkan kemampuan di bidang web development.
 
-Currently, two official plugins are available:
+Website ini dibuat untuk memperkenalkan diri, menampilkan keahlian, mendokumentasikan proyek, dan menyediakan sarana komunikasi.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Responsive design untuk desktop dan mobile
+- Dark mode dan light mode
+- Smooth scrolling
+- Animasi interaktif
+- Animated navigation
+- Skills showcase
+- Project showcase dengan detail modal
+- Contact form
+- Custom cursor
+- Back to top button
+- Scroll progress indicator
+- Preloader animation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- JavaScript
+- CSS
+- Motion
+- GSAP
+- Lenis
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```text
+website-pertama/
+├── public/
+│   ├── favicon.svg
+│   └── profile.jpg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── AnimatedTitle.jsx
+│   │   ├── BackToTop.jsx
+│   │   ├── CustomCursor.jsx
+│   │   ├── Footer.jsx
+│   │   ├── MagneticButton.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── Preloader.jsx
+│   │   ├── ScrollProgress.jsx
+│   │   └── SmoothScroll.jsx
+│   ├── sections/
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx
+│   │   ├── Home.jsx
+│   │   ├── Projects.jsx
+│   │   └── Skills.jsx
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## 🚀 Getting Started
+
+Pastikan Node.js sudah terpasang.
+
+Clone repository:
+
+```bash
+git clone https://github.com/ilhamarifin1/ilham-dev-portfolio.git
+```
+
+Masuk ke folder proyek:
+
+```bash
+cd ilham-dev-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Jalankan development server:
+
+```bash
+npm run dev
+```
+
+Build untuk production:
+
+```bash
+npm run build
+```
+
+Preview hasil production:
+
+```bash
+npm run preview
+```
+
+## 👨‍💻 Author
+
+**Ilham Arifin**
+
+Aspiring Fullstack Developer.
+
+- GitHub: [@ilhamarifin1](https://github.com/ilhamarifin1)
+- Instagram: [@silhxm](https://www.instagram.com/silhxm/)
+
+---
+
+Made with React & passion.
