@@ -1,0 +1,51 @@
+
+:root {
+  font-family: Arial, sans-serif;
+
+  /* DARK MODE */
+  --bg-color: #252a2d;
+  --surface-color: #303638;
+  --card-color: #394144;
+  --text-color: #f2e9e8;
+  --muted-color: #c5c9c5;
+  --border-color: #50585a;
+
+  --pink: #c58f98;
+  --blue: #91a9bb;
+  --olive: #92966b;
+
+  color: var(--text-color);
+  background: var(--bg-color);
+}
+
+[data-theme="light"] {
+  --bg-color: #f2eeeb;
+  --surface-color: #e8e1de;
+  --card-color: #ffffff;
+  --text-color: #303638;
+  --muted-color: #686d6b;
+  --border-color: #d6ccca;
+
+  --pink: #b87984;
+  --blue: #718fa5;
+  --olive: #7d8358;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
